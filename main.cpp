@@ -1,3 +1,12 @@
+/**
+ * @file main.cpp
+ * @author Gabbie Dement
+ * @date 2026-04-17
+ * @brief driver file for employee, officer, and supervisor classes
+ * 
+ * for testing to verify if everything functions and calculates correctly
+ */
+
 
 #include <iostream>
 #include "Employee.h"
@@ -55,6 +64,16 @@ int main() {
   return 0;
 }
 
+
+/**
+ * runs a set of tests on an employee
+ *
+ * @param Employee &e reference to the employee being tested
+ * @pre employee (e) needes to exist
+ * @return void 
+ * @post employee gets a raise and data is printed
+ * 
+ */
 void runEmployeeTests(Employee &e) {
   
   cout << "Initial print():" << endl;

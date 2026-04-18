@@ -1,3 +1,12 @@
+/**
+ * @file Supervisor.cpp
+ * @author Gabbie Dement
+ * @date 2026-04-17
+ * @brief implementation of supervisor class methods
+ * 
+ * implements the logic for supervisor specific things like the pay bonus and printing
+ */
+
 #include "Supervisor.h"
 #include <iostream>
 

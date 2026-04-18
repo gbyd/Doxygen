@@ -1,0 +1,5 @@
+<map id="Employee" name="Employee">
+<area shape="rect" id="node1" title="class for managing employee data and payroll" alt="" coords="45,5,132,32"/>
+<area shape="rect" id="node2" href="$classOfficer.html" title="for an officer level employee with an added evilness variable" alt="" coords="5,80,71,107"/>
+<area shape="rect" id="node3" href="$classSupervisor.html" title="for a supervisor who manages a number of employees" alt="" coords="95,80,186,107"/>
+</map>

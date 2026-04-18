@@ -1,0 +1,4 @@
+<map id="Supervisor" name="Supervisor">
+<area shape="rect" id="node1" title="for a supervisor who manages a number of employees" alt="" coords="5,80,96,107"/>
+<area shape="rect" id="node2" href="$classEmployee.html" title="class for managing employee data and payroll" alt="" coords="7,5,94,32"/>
+</map>

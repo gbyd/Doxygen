@@ -1,3 +1,12 @@
+/**
+ * @file Officer.cpp
+ * @author Gabbie Dement
+ * @date 2026-04-17
+ * @brief implementation of the officer class methods
+ * 
+ * implements the specific print any pay calculation logic for officers
+ */
+
 #include "Officer.h"
 #include <iostream>
 

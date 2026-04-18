@@ -1,3 +1,12 @@
+/**
+ * @file Employee.cpp
+ * @author Gabbie Dement
+ * @date 2026-04-17
+ * @brief implementation of the employee class method
+ * 
+ * logic for pay calculations, raises, and printing employee info
+ */
+
 #include "Employee.h"
 #include <iostream>
 
