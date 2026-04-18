@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['supervisor_12',['Supervisor',['../classSupervisor.html',1,'Supervisor'],['../classSupervisor.html#a9d7eafc36b5429092ba0f758bc7841c4',1,'Supervisor::Supervisor()'],['../classSupervisor.html#a02d9245744652deb20e9408001d6ed3b',1,'Supervisor::Supervisor(int ID, int years, double hourlyRate, float hoursWorked, int numSupervised)']]],
-  ['supervisor_2ecpp_13',['Supervisor.cpp',['../Supervisor_8cpp.html',1,'']]],
-  ['supervisor_2eh_14',['Supervisor.h',['../Supervisor_8h.html',1,'']]]
+  ['officer_12',['Officer',['../classOfficer.html',1,'Officer'],['../classOfficer.html#a80ac1e36a3f36c3a7e12b5dc9320ad89',1,'Officer::Officer()'],['../classOfficer.html#ac75c45d6e8628606278cb4ce6596f67f',1,'Officer::Officer(int ID, int years, double hourlyRate, float hoursWorked, double evilness)']]],
+  ['officer_2ecpp_13',['Officer.cpp',['../Officer_8cpp.html',1,'']]],
+  ['officer_2eh_14',['Officer.h',['../Officer_8h.html',1,'']]]
 ];

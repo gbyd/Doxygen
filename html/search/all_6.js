@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['readme_10',['README',['../md_README.html',1,'']]],
-  ['runemployeetests_11',['runEmployeeTests',['../main_8cpp.html#a9ccea1912d6e2275d5612e294919d113',1,'main.cpp']]]
+  ['numsupervised_11',['numSupervised',['../classSupervisor.html#af8b7097d8147c93a68d1f63c5b898797',1,'Supervisor']]]
 ];
